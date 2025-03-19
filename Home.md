@@ -22,3 +22,6 @@ Welcome to the ESP32-S3-AmourK08-4Keys wiki!
 ## 显示屏幕
 屏幕支持7脚TFT屏幕，尺寸为1.3寸，如果要使用其他尺寸屏幕可能无法用螺丝柱，需要用双面胶固定
 <img src="https://github.com/user-attachments/assets/e08f31c6-6452-47ab-bf8b-f410d86588b0" alt="image" width="800" />
+
+## 关于陀螺仪MPU6050和温湿度传感器AHT20
+这两个设备都是通过I2C接口传输数据，如果只玩小智对话，都可以不需要焊接的，留空就行
